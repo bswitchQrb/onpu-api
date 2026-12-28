@@ -6,6 +6,10 @@ spring:
     driver-class-name: org.postgresql.Driver
   flyway:
     enabled: true
+    # DB に一時的につながらないだけで起動に失敗しないように、間をあけて再試行する。
+    # 待ち時間は 1, 2, 4, 8 秒と延び、10 秒で頭打ち（合計 4 分半ほど + 接続の失敗にかかる時間）
+    connect-retries: 30
+    connect-retries-interval: 10s
 
 app:
   jwt:
