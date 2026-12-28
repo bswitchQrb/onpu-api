@@ -28,7 +28,8 @@ public class HealthController {
         try {
             healthService.checkDatabase();
             return ResponseEntity.ok(Map.of("status", "ok"));
-        } catch (DataAccessException e) {
+        } catch (DataAccessException | org.jooq.exception.DataAccessException e) {
+            // 接続できないときは、Spring の例外に変換されず jOOQ の例外のまま飛んでくる
             log.warn("ヘルスチェックで DB に届きませんでした", e);
             return ResponseEntity.status(HttpStatus.SERVICE_UNAVAILABLE).body(Map.of("status", "error"));
         }
