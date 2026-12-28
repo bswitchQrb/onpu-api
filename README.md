@@ -28,7 +28,7 @@
 
 ## 技術スタック
 
-- **Spring Boot 3.4.4** (Java 17)
+- **Spring Boot 3.4.4** (Java 21)
 - **jOOQ 3.19**（型安全SQL）
 - **Flyway**（DBマイグレーション）
 - **Spring Security** + **JWT**（認証）
@@ -67,7 +67,7 @@
 ## 開発
 
 ### 前提条件
-- Java 17
+- Java 21
 - Docker（PostgreSQL用）
 
 ### ローカル起動
