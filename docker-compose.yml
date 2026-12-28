@@ -1,6 +1,6 @@
 services:
   postgres:
-    image: postgres:16
+    image: postgres:17
     container_name: onpu-postgres
     environment:
       POSTGRES_DB: onpu
@@ -9,7 +9,7 @@ services:
     ports:
       - "5432:5432"
     volumes:
-      - onpu-postgres-data:/var/lib/postgresql/data
+      - onpu-postgres17-data:/var/lib/postgresql/data
 
 volumes:
-  onpu-postgres-data:
+  onpu-postgres17-data:
