@@ -21,18 +21,18 @@
                                         │ JDBC
                               ┌─────────▼──────────┐
                               │  Supabase           │
-                              │  PostgreSQL 16      │
+                              │  PostgreSQL 17      │
                               │  (ap-northeast-1)   │
                               └────────────────────┘
 ```
 
 ## 技術スタック
 
-- **Spring Boot 3.4.4** (Java 21)
-- **jOOQ 3.19**（型安全SQL）
+- **Spring Boot 4.2.1** (Java 21)
+- **jOOQ 3.21**（型安全SQL）
 - **Flyway**（DBマイグレーション）
 - **Spring Security** + **JWT**（認証）
-- **PostgreSQL 16**（Supabase）
+- **PostgreSQL 17**（Supabase）
 
 ## API エンドポイント
 

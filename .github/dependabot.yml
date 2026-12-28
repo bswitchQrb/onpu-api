@@ -12,9 +12,9 @@ updates:
       gradle-minor-patch:
         update-types: [minor, patch]
     ignore:
-      # Spring Boot 3.4 が使う jOOQ は 3.19 系。コード生成だけ新しくならないように、Spring Boot を上げるまでは 3.19 系に止める
+      # Spring Boot 4.2 が使う jOOQ は 3.21 系。コード生成だけ新しくならないように、Spring Boot を上げるまでは 3.21 系に止める
       - dependency-name: "org.jooq.jooq-codegen-gradle"
-        versions: [">= 3.20"]
+        versions: [">= 3.22"]
 
   - package-ecosystem: github-actions
     directory: /

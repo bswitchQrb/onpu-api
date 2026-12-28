@@ -14,13 +14,14 @@ import org.jooq.TableField;
 import org.jooq.UniqueKey;
 import org.jooq.impl.DSL;
 import org.jooq.impl.Internal;
+import org.jooq.impl.QOM.ForeignKeyRule;
 
 
 /**
  * A class modelling foreign key relationships and constraints of tables in
  * public.
  */
-@SuppressWarnings({ "all", "unchecked", "rawtypes" })
+@SuppressWarnings({ "all", "unchecked", "rawtypes", "this-escape" })
 public class Keys {
 
     // -------------------------------------------------------------------------
@@ -35,5 +36,5 @@ public class Keys {
     // FOREIGN KEY definitions
     // -------------------------------------------------------------------------
 
-    public static final ForeignKey<AnswerLogsRecord, UsersRecord> ANSWER_LOGS__ANSWER_LOGS_USER_ID_FKEY = Internal.createForeignKey(AnswerLogs.ANSWER_LOGS, DSL.name("answer_logs_user_id_fkey"), new TableField[] { AnswerLogs.ANSWER_LOGS.USER_ID }, Keys.USERS_PKEY, new TableField[] { Users.USERS.ID }, true);
+    public static final ForeignKey<AnswerLogsRecord, UsersRecord> ANSWER_LOGS__ANSWER_LOGS_USER_ID_FKEY = Internal.createForeignKey(AnswerLogs.ANSWER_LOGS, DSL.name("answer_logs_user_id_fkey"), new TableField[] { AnswerLogs.ANSWER_LOGS.USER_ID }, Keys.USERS_PKEY, new TableField[] { Users.USERS.ID }, true, ForeignKeyRule.NO_ACTION, ForeignKeyRule.NO_ACTION);
 }
